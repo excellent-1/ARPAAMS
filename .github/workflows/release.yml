@@ -1,4 +1,4 @@
-﻿name: CI - Build & Release
+name: CI - Build & Release
 
 on:
   push:
@@ -76,7 +76,7 @@ jobs:
           cp -r build/* artifacts/ || true
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ARPAAMS-${{ matrix.os }}-${{ matrix.build_type }}
           path: artifacts
