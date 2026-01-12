@@ -1,4 +1,4 @@
-﻿name: CI - Build & Release
+name: CI - Build & Release
 
 on:
   push:
@@ -88,7 +88,7 @@ jobs:
 
     steps:
       - name: Download artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: ARPAAMS-ubuntu-latest-Release
           path: artifacts
