@@ -1,4 +1,4 @@
-﻿name: CI - Build & Release
+name: CI - Build & Release
 
 on:
   push:
@@ -94,7 +94,7 @@ jobs:
           path: artifacts
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           name: "ARPAAMS ${{ github.ref_name }}"
         env:
